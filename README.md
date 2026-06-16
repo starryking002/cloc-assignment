@@ -16,5 +16,7 @@ winget install cloc
 Enter the git directory
 
 ```text
+cd "your git directory"
 cloc .
 ```
+`.` represents the git directory.
